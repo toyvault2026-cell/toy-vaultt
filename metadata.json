@@ -1,0 +1,6 @@
+{
+  "name": "TOY VAULT",
+  "description": "Curated toys, die-cast models, RC vehicles, action figures, and collectibles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,918 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOY VAULT — Curated Toys, Die-Cast Models &amp; Collectibles</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b0811c32465b7278===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C8102E',
+        'on-brand-red': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#9E001F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFF0F2',
+        'light-on-primary-container': '#7A0016',
+        'light-secondary': '#3F3F46',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F4F5',
+        'light-on-secondary-container': '#1A1A1D',
+        'light-tertiary': '#005468',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1A1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F4F4F5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F8FA',
+        'light-surface-container': '#F2F3F5',
+        'light-surface-container-high': '#EAECEF',
+        'light-surface-container-highest': '#E1E3E6',
+        'light-on-surface': '#1A1A1D',
+        'light-surface-variant': '#F4F4F5',
+        'light-on-surface-variant': '#52525B',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#E4E4E7',
+        'light-inverse-surface': '#1A1A1D',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#FFB3B1',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680011',
+        'dark-primary-container': '#9E001F',
+        'dark-on-primary-container': '#FFDAD8',
+        'dark-secondary': '#D4D4D8',
+        'dark-on-secondary': '#18181B',
+        'dark-secondary-container': '#27272A',
+        'dark-on-secondary-container': '#F4F4F5',
+        'dark-tertiary': '#82D1ED',
+        'dark-on-tertiary': '#003543',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141416',
+        'dark-on-background': '#F4F4F5',
+        'dark-surface': '#141416',
+        'dark-surface-dim': '#141416',
+        'dark-surface-bright': '#27272A',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1C1C1F',
+        'dark-surface-container': '#222226',
+        'dark-surface-container-high': '#2C2C31',
+        'dark-surface-container-highest': '#36363C',
+        'dark-on-surface': '#F4F4F5',
+        'dark-surface-variant': '#27272A',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#3F3F46',
+        'dark-inverse-surface': '#F4F4F5',
+        'dark-inverse-on-surface': '#1A1A1D',
+        'dark-inverse-primary': '#9E001F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-sm': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col">
+
+  <!-- Announcement Bar -->
+  <div class="bg-brand-red text-on-brand-red py-2 px-gutter-md text-center">
+    <p data-design-text-token="label-md" class="font-label text-label-md">
+      Complimentary Express Delivery on Orders Over ₹2,499  •  New POP RACE &amp; Bburago 1:18 Collector Editions Now In Stock
+    </p>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+      <div class="flex items-center justify-between gap-gutter-md h-20">
+        <!-- Mobile Menu Button + Logo -->
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" id="mobile-menu-btn" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface hover:bg-light-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+          </button>
+          <a href="../home/ToyVaultHome.html" class="flex items-center gap-3 shrink-0" aria-label="TOY VAULT — More Than Just Toys">
+            <svg width="42" height="42" viewBox="0 0 100 100" fill="none" aria-hidden="true" class="shrink-0">
+              <circle cx="50" cy="50" r="36" stroke="#1A1A1D" stroke-width="7"></circle>
+              <circle cx="50" cy="50" r="24" stroke="#1A1A1D" stroke-width="7"></circle>
+              <line x1="50" y1="8" x2="50" y2="36" stroke="#1A1A1D" stroke-width="8" stroke-linecap="round"></line>
+              <line x1="90" y1="37" x2="63" y2="46" stroke="#1A1A1D" stroke-width="8" stroke-linecap="round"></line>
+              <line x1="75" y1="84" x2="58" y2="61" stroke="#1A1A1D" stroke-width="8" stroke-linecap="round"></line>
+              <line x1="25" y1="84" x2="42" y2="61" stroke="#1A1A1D" stroke-width="8" stroke-linecap="round"></line>
+              <line x1="10" y1="37" x2="37" y2="46" stroke="#1A1A1D" stroke-width="8" stroke-linecap="round"></line>
+              <circle cx="50" cy="50" r="14" fill="#FFFFFF" stroke="#1A1A1D" stroke-width="5"></circle>
+              <circle cx="50" cy="50" r="8" fill="#1A1A1D"></circle>
+            </svg>
+            <span class="flex flex-col">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg tracking-widest text-light-on-surface leading-none">TOY VAULT</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm tracking-wider text-light-on-surface-variant leading-none mt-1">MORE THAN JUST TOYS.</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Desktop Primary Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-md">
+          <a href="../home/ToyVaultHome.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1 whitespace-nowrap">Home</a>
+          <a href="../shop-all/ToyVaultShopAll.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Shop All</a>
+          <a href="../shop-all/ToyVaultShopAll.html?cat=rc" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">RC Vehicles</a>
+          <a href="../shop-all/ToyVaultShopAll.html?cat=diecast" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Die-Cast Cars</a>
+          <a href="../shop-all/ToyVaultShopAll.html?cat=figures" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Action Figures</a>
+          <a href="../shop-all/ToyVaultShopAll.html?cat=collectibles" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Collectibles</a>
+          <a href="../shop-all/ToyVaultShopAll.html?sort=new" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">New Arrivals</a>
+        </nav>
+
+        <!-- Search + Utility Icons -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="relative hidden md:block w-48 xl:w-60">
+            <label for="header-search" class="sr-only">Search toys and collectibles</label>
+            <span class="material-symbols-outlined text-[20px] text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="header-search" type="search" placeholder="Search cars, RC, figures..." autocomplete="off" class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-low pl-10 pr-gutter-md py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:bg-light-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <!-- Instant Search Suggestions -->
+            <div id="search-suggestions" hidden class="absolute left-0 right-0 top-full mt-2 rounded-md border border-light-outline-variant bg-light-surface shadow-lg overflow-hidden z-50">
+              <div class="px-gutter-md py-2 bg-light-surface-container-low border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Suggested Matches</span>
+              </div>
+              <ul id="search-results-list" class="divide-y divide-light-outline-variant"></ul>
+            </div>
+          </div>
+
+          <button type="button" id="account-btn" aria-label="My Account and Order Tracking" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          </button>
+
+          <button type="button" id="wishlist-btn" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            <span id="wishlist-badge" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums" hidden>0</span>
+          </button>
+
+          <a href="https://wa.me/919791691028" target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp +91 97916 91028" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md">
+      <div class="mb-gutter-md">
+        <input type="search" placeholder="Search TOY VAULT..." class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2 font-body text-body-md text-light-on-surface">
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-sm">
+        <a href="../home/ToyVaultHome.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary py-1.5">Home</a>
+        <a href="../shop-all/ToyVaultShopAll.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-1.5">Shop All</a>
+        <a href="../shop-all/ToyVaultShopAll.html?cat=rc" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-1.5">RC Vehicles</a>
+        <a href="../shop-all/ToyVaultShopAll.html?cat=diecast" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-1.5">Die-Cast Cars</a>
+        <a href="../shop-all/ToyVaultShopAll.html?cat=figures" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-1.5">Action Figures</a>
+        <a href="../shop-all/ToyVaultShopAll.html?cat=collectibles" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-1.5">Collectibles</a>
+        <a href="../shop-all/ToyVaultShopAll.html?sort=new" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-1.5">New Arrivals</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Banner -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section-sm lg:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md items-start">
+            <span data-design-text-token="label-md" class="inline-flex items-center px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+              Curated Collector &amp; Hobby Store
+            </span>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Discover Your Next Favourite.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Explore the world of toys, collectibles and hobby experiences.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="../shop-all/ToyVaultShopAll.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Now</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#featured-collection" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">View Editions</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpD4OoBqzLoa-ZEC3EvjHh9rCXjetiN0Gz4nbY5Pj_11C7bx6cAzE0Z8z2ZWcT1orireO2-wrVCA-KgeaLo8AggYGeQnMwNzvPXux4DyEDORMN-toNWIMjuasoT6voP3pPEv2IGPipbOcSQNo-NzQHTnMj69OTPZNcnX3nzYvDeJvC_VS4G36jiwR-yZ7UObKJHOdtLVA4TD6oLiAthaiwbjqXaDkJyCHv8FSZt2HNgloZHwi8jSXd" alt="Classic red 1:18 die-cast supercar, remote-control rally car, and collector figure on a minimalist pedestal" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="30046e0a4b891089===../../images/hero_toy_vault.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section id="shop-by-category" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-primary">Curated Departments</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mt-1 tracking-wide">SHOP BY CATEGORY</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Precision-crafted models, RC machines, and collector displays across eight signature departments.</p>
+        </div>
+        <a href="../shop-all/ToyVaultShopAll.html" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline shrink-0">
+          <span data-design-text-token="label-lg">View All Collections</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch">
+        <a href="../shop-all/ToyVaultShopAll.html?cat=rc" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBevw8YP41KICmWRLD2emV45uVPrUhKYuZkq5kX8L_fGZoJOq0CbvRc3a543NLYZkaodK68-x0XJqkBfVV7XyR27eS_W7C8CjwAVAXi8oDRBef7QkoUfHgALnJef3dAvN7THSJUi15xKdtLTe06ek0wEwnDxZUbn2I6_bZbt131ht9WP1wHHYFg8iN6lwmZ0kiN6wpSw_xaSUrHSwu8NqwUebWWonoHLM3shCEX6TVDZZxhoQ" alt="RC Cars" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="e4044f6b9d5fab57===../../images/cat_rc_cars.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">RC Cars</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=diecast" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDByy9xxR43LHpIQUvVQyxdjhRfAJh6vH6VcHy_HmXB-XAj0l1Evc-yaPJQOooSjTciwIjWE4Va0EgQXrjTLVuh5KpRwJX3gscmlHTZhhR2jJYoZaK1sy4y7838zDyYlZjQ1KXkhTlR8Mmod8CXq4INQNp7lwdaVciNMMVsePJyksjuS39nBsx5vESaZc9l7GMCYPC8mLOipLDu-KYzu9xDez1QxIIsnFXGVcjx9D4ycN_B5leiVu0bozk" alt="Die-Cast Cars &amp; Bikes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="f661771b6ca56a49===../../images/cat_diecast_cars.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Die-Cast Cars &amp; Bikes</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=hot-wheels" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8Rbe1KS3L2s0DR8VvP0H0f0GvSVfhiZnWlcBnXVIkIcqc_J0Ev-Hr10OwFknV3tiCmf-aiVez5ql19w-1edLGUTYRHLb8b_fZKr23pCz__yWlsaq4RZZofJP5EFDZw58ngPfdBUx1CvsGDgYpkgTBihpPNc4RlV3GCpCESOSzYwBxaDXsjk7bZDrECLqJEvej_VyS4ym8E8hrvlLff6KPihYgPGlUgBTJS9tuzMTy77q2rkfKVEU" alt="Hot Wheels" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="fe181cb99e3c3293===../../images/cat_hot_wheels.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Hot Wheels</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=construction" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9EczFk6j1g0rltyU96B9_SFCslVwPn8mhYxHEydqLJ0Bd4j-F4y78DjOMXEuzyHqTjJ4aoGsgGhrZTo10E0B7qF4u7tKo8UyBR-6P5bvA-YxQOl4M4B6KNqFF7mIhTTacwjWeSSNuR_RFL2fTgUkLWakDcZvptRxaki2SUpQDiOtG8KvrAPqIOjhEsDoFc6KEyuQ2lkrLz8tA5Qd7tlughM9_YuZoy-LIPEo4ZNmTQgr0B6mg57zFvA" alt="Construction Vehicles" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="f5248c7ecd7b286a===../../images/cat_construction.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Construction Vehicles</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=rc-aviation" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkPPAApNgrjBiyFR57KelFTXdgrvE8WOg8jHLwAcvZUVMll6DNHO5NMiv6jYXGS5OdZIX1eNTM093m7e3_u0lVir70tUqAnyHuOhlBQoPPwuKT0eQU1WkUPYfF8IqV1RSpUptc9j4RO0Uvdjcn7wAompQyuAkzrW8bvsR85wqZz2WXtOA0WAkNo2K5BcMwXdiM-7TInHBuACoT_ProDTsTfUOP2r2OJT1ynm9VKRTqBj1NR5Q" alt="RC Jets &amp; Helicopters" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="562d92e6cfc9446a===../../images/cat_rc_jets.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">RC Jets &amp; Helicopters</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=figures" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFGIv9-VjDos3htNnVwHEKd90wE_EqNMMoHmPWZ7ABQ-FsLhPnbgvHrUOn5-PAcs2isg14rwIjyOYIf96nxhauLKBloRrXoMLwIol-Z7ney_CO-yEhiaTOSPlEsRzRfAduBfbjVxu9lnglkSeB24ibLjv2sJI09d86vbkhaA6KaqVzhy_afCbl-V-iE4Gk3JFWwtgeDl5nofuhM1ASXpV59AOanfqD0UDesrwuphbl5i94A-zMduVOsghh5Q" alt="Action Figures" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="8f1f4765fb5319d0===../../images/cat_action_figures.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Action Figures</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=collectibles" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-pyLO2FVEzU175rqabDCgtZs6ziP9GGfiDIYx0Cih6KBDzlhHpMibfVGWL73omn-V8UuKebL5E-QRogCbKnNXev0FRWE9ETZsqQF6_BjGVWJFc3laNvE2_8E9Q1PNyOhFAXjeelBJbCI7MTJqiab4AQ5JsxhIK6hhBbED99gqaZ9dFGt11nM_dOzUkrFSL5Hgg5lgSLfZ0B90hVvnFWBsiN0Z2GLSpV0h3rYDGcXoEiJKcNBmxPRpS32qWRlATdhSIA" alt="Collectibles &amp; Playsets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="231dab4f0d271c5a===../../images/cat_collectibles_playsets.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Collectibles &amp; Playsets</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../shop-all/ToyVaultShopAll.html?cat=garages" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm transition-all duration-state-change">
+          <div class="aspect-square rounded bg-light-surface overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTtQIWRk8rWeHDw56MpRxeKBHUYRk46MPxMBClWEXWeusU9wwlOJkIo__pDxV8HDtnKaQWX7XLAQswPI59eTSsETswrFGKLg4ggr-RI-bG1Y9a5I9_sHS-ZeM40ap-Untl4aJ5FXE6h0ybDWCGZIIKG-js9jg4QtoNmTBmdxnEgu-m38j7FM149r7d2hhlahLFkE8lj6z2C_mnOvHHTH5SC1Kx0iFY7fOE1PLUK_xbIgaK7zOqn388ov3kvtwx" alt="Die-Cast Garages &amp; Displays" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="fb5d8e5b3c915269===../../images/cat_garages_displays.jpg">
+          </div>
+          <div class="flex items-center justify-between gap-2 px-1 pb-1 mt-auto">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Die-Cast Garages &amp; Displays</h3>
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Best Sellers (4-column desktop grid) -->
+    <section class="bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Best Sellers</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Our most sought-after die-cast models, RC machines, and collector figures.</p>
+          </div>
+          <a href="../shop-all/ToyVaultShopAll.html?sort=popular" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+            <span data-design-text-token="label-lg">Shop All Best Sellers</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFTll3QNmy5RaBYR5ZDo7AVrdHOBYx2N50gDx5LlK5XipmUREzYoBB_PUyFxc6Xuknh6plCbVcHieX8NQjTabS3W-EmycG9kvXfZQ_gIGI9A031coHdnYZr0MDXmAt5b2sDZioQX7JNUOqiZCUUnhKlPu2nsoh-H-fLj2zHJbgB8PTnupFUKvakv6TGDSAhRljgkDAuWmxV9rq_pNXdDrCE5nocbZHP1WHsZmInmKSk-4km9ZaEdZFs9I" alt="Bburago 1:18 Porsche 911 GT3 RS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="2b70b9eb23661720===../../images/prod_porsche_gt3.jpg">
+              </a>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Best Seller</span>
+              </span>
+              <button type="button" aria-label="Save to wishlist" onclick="toggleWishlist(this, &#39;Bburago 1:18 Porsche 911 GT3 RS&#39;)" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:text-light-primary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Bburago • 1:18 Die-Cast</span>
+              <a href="../product-detail/ToyVaultProductDetail.html" class="hover:text-light-primary transition-colors">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Porsche 911 GT3 RS Weissach</h3>
+              </a>
+              <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹5,499</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+              <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%20Porsche%20911%20GT3%20RS%20Weissach%20(%E2%82%B95%2C499)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+              </a>
+              <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBevw8YP41KICmWRLD2emV45uVPrUhKYuZkq5kX8L_fGZoJOq0CbvRc3a543NLYZkaodK68-x0XJqkBfVV7XyR27eS_W7C8CjwAVAXi8oDRBef7QkoUfHgALnJef3dAvN7THSJUi15xKdtLTe06ek0wEwnDxZUbn2I6_bZbt131ht9WP1wHHYFg8iN6lwmZ0kiN6wpSw_xaSUrHSwu8NqwUebWWonoHLM3shCEX6TVDZZxhoQ" alt="Trends Hobby 1:10 Apex RC Drift Car" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="e4044f6b9d5fab57===../../images/cat_rc_cars.jpg">
+              </a>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Best Seller</span>
+              </span>
+              <button type="button" aria-label="Save to wishlist" onclick="toggleWishlist(this, &#39;Trends Hobby 1:10 Apex RC&#39;)" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:text-light-primary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Trends Hobby • 1:10 RC</span>
+              <a href="../product-detail/ToyVaultProductDetail.html" class="hover:text-light-primary transition-colors">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apex Brushless RC Drift Pro</h3>
+              </a>
+              <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹12,499</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+              <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%20Apex%20Brushless%20RC%20Drift%20Pro%20(%E2%82%B912%2C499)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+              </a>
+              <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOz3ZsYlmj0Teka9fpYIpJm7ECwRV-HOI0mxavYmJAMRPkx1WN4BRg_WQWC53_aUw_bo6f-vpRxCD2EOGF-j7Ikt-s9QnY05NN67na82fshCrqjTtr08dzXHXju-WPan2GmbKobRZhjkFDzdQx_PfukOqXJYmMCEBpk5_A3ZUHLJ13GphHx6vyAAF8WgTZGhl1HI1FL1pgNJQ2KNrRFMjtSlsSSxmtosn2IpOBQyh2ZWdG76kgc0gDMYIfeVb6eA" alt="POP RACE 1:64 Nissan Skyline GT-R" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="90c2579a63f2ce9e===../../images/prod_pop_race_skyline.jpg">
+              </a>
+              <span data-component-id="badge-status-neutral" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface">
+                <span data-design-text-token="label-md" class="font-label text-label-md">New Arrival</span>
+              </span>
+              <button type="button" aria-label="Save to wishlist" onclick="toggleWishlist(this, &#39;POP RACE Skyline GT-R&#39;)" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:text-light-primary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">POP RACE • 1:64 Die-Cast</span>
+              <a href="../product-detail/ToyVaultProductDetail.html" class="hover:text-light-primary transition-colors">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nissan Skyline GT-R R34 V-Spec</h3>
+              </a>
+              <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹1,999</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+              <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%20Nissan%20Skyline%20GT-R%20R34%20V-Spec%20(%E2%82%B91%2C999)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+              </a>
+              <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8yDjUHx_6uFwrC5JlqWJa4tRF1r0sGepsqdVJhu9rnPsZWEhaQhFxnI1g1AD1ONy9YqzCimcBRoWB6Tj5lbr9o0T90OiYsnGrmM83-OX_OlIrrLF1AtbcUPKX_q7ZvqE67wb6lq2gHwit3w6k1Xro2lQQCsKr6qFYRMkA9_nJkAo6l2DSvE9-R8Rzj52IKHcjYwprF-jy3xt4Fol1JBFmrpPs9PXka1jq19tckZKEQqQiQhVEr_KMYhVe" alt="JADA Toys 1:24 Dodge Charger R/T" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="1b263e0eb7ae520a===../../images/prod_jada_charger.jpg">
+              </a>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Best Seller</span>
+              </span>
+              <button type="button" aria-label="Save to wishlist" onclick="toggleWishlist(this, &#39;JADA Toys Dodge Charger R/T&#39;)" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant inline-flex items-center justify-center hover:text-light-primary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">JADA Toys • 1:24 Die-Cast</span>
+              <a href="../product-detail/ToyVaultProductDetail.html" class="hover:text-light-primary transition-colors">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1970 Dodge Charger R/T</h3>
+              </a>
+              <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹2,899</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-warning">Low Stock</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+              <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%201970%20Dodge%20Charger%20R%2FT%20(%E2%82%B92%2C899)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+              </a>
+              <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals Carousel/Grid -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">New Arrivals</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Freshly unboxed releases from leading international hobby houses.</p>
+        </div>
+        <a href="../shop-all/ToyVaultShopAll.html?sort=new" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+          <span data-design-text-token="label-lg">Explore New Releases</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+            <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkPPAApNgrjBiyFR57KelFTXdgrvE8WOg8jHLwAcvZUVMll6DNHO5NMiv6jYXGS5OdZIX1eNTM093m7e3_u0lVir70tUqAnyHuOhlBQoPPwuKT0eQU1WkUPYfF8IqV1RSpUptc9j4RO0Uvdjcn7wAompQyuAkzrW8bvsR85wqZz2WXtOA0WAkNo2K5BcMwXdiM-7TInHBuACoT_ProDTsTfUOP2r2OJT1ynm9VKRTqBj1NR5Q" alt="Trends Hobby Twin-EDF Falcon RC Jet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="562d92e6cfc9446a===../../images/cat_rc_jets.jpg">
+            </a>
+            <span class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md">New Arrival</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Trends Hobby • RC Aviation</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Falcon Twin-EDF 64mm Jet</h3>
+            <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹18,499</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+            <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%20Falcon%20Twin-EDF%2064mm%20Jet%20(%E2%82%B918%2C499)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+            </a>
+            <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+            <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFGIv9-VjDos3htNnVwHEKd90wE_EqNMMoHmPWZ7ABQ-FsLhPnbgvHrUOn5-PAcs2isg14rwIjyOYIf96nxhauLKBloRrXoMLwIol-Z7ney_CO-yEhiaTOSPlEsRzRfAduBfbjVxu9lnglkSeB24ibLjv2sJI09d86vbkhaA6KaqVzhy_afCbl-V-iE4Gk3JFWwtgeDl5nofuhM1ASXpV59AOanfqD0UDesrwuphbl5i94A-zMduVOsghh5Q" alt="Vanguard Collector Series Mecha Figure" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="8f1f4765fb5319d0===../../images/cat_action_figures.jpg">
+            </a>
+            <span class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md">New Arrival</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Collectibles • 1:12 Scale</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vanguard Mk. IV Collector Figure</h3>
+            <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹7,499</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+            <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%20Vanguard%20Mk.%20IV%20Collector%20Figure%20(%E2%82%B97%2C499)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+            </a>
+            <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+            <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9EczFk6j1g0rltyU96B9_SFCslVwPn8mhYxHEydqLJ0Bd4j-F4y78DjOMXEuzyHqTjJ4aoGsgGhrZTo10E0B7qF4u7tKo8UyBR-6P5bvA-YxQOl4M4B6KNqFF7mIhTTacwjWeSSNuR_RFL2fTgUkLWakDcZvptRxaki2SUpQDiOtG8KvrAPqIOjhEsDoFc6KEyuQ2lkrLz8tA5Qd7tlughM9_YuZoy-LIPEo4ZNmTQgr0B6mg57zFvA" alt="Heavy-Duty 1:14 RC Hydraulic Excavator" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="f5248c7ecd7b286a===../../images/cat_construction.jpg">
+            </a>
+            <span class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md">New Arrival</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">CCA • Construction RC</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1:14 Metal Excavator 22-Ch</h3>
+            <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹14,999</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+            <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%201%3A14%20Metal%20Excavator%2022-Ch%20(%E2%82%B914%2C999)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+            </a>
+            <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface flex flex-col overflow-hidden group hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+            <a href="../product-detail/ToyVaultProductDetail.html" class="block w-full h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8Rbe1KS3L2s0DR8VvP0H0f0GvSVfhiZnWlcBnXVIkIcqc_J0Ev-Hr10OwFknV3tiCmf-aiVez5ql19w-1edLGUTYRHLb8b_fZKr23pCz__yWlsaq4RZZofJP5EFDZw58ngPfdBUx1CvsGDgYpkgTBihpPNc4RlV3GCpCESOSzYwBxaDXsjk7bZDrECLqJEvej_VyS4ym8E8hrvlLff6KPihYgPGlUgBTJS9tuzMTy77q2rkfKVEU" alt="Hot Wheels Red Line Club Exclusive" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="fe181cb99e3c3293===../../images/cat_hot_wheels.jpg">
+            </a>
+            <span class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface">
+              <span data-design-text-token="label-md" class="font-label text-label-md">New Arrival</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Hot Wheels • Collector</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">RLC Spectraflame Red GT</h3>
+            <div class="flex items-center justify-between pt-gutter-xs mt-auto">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹3,299</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Stock</span>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md flex flex-col gap-2">
+            <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20order%20RLC%20Spectraflame%20Red%20GT%20(%E2%82%B93%2C299)." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">ENQUIRE ON WHATSAPP</span>
+            </a>
+            <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change inline-flex items-center justify-center gap-2">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md">DM US ON INSTAGRAM</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Brands -->
+    <section class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section-sm">
+        <div class="text-center mb-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Featured Brands</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Official retail partner for the world&#39;s finest die-cast and hobby makers.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+          <a href="../shop-all/ToyVaultShopAll.html?brand=hot-wheels" class="rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-md flex items-center justify-center hover:border-light-primary transition-colors">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tracking-wide">HOT WHEELS</span>
+          </a>
+          <a href="../shop-all/ToyVaultShopAll.html?brand=jada" class="rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-md flex items-center justify-center hover:border-light-primary transition-colors">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tracking-wide">JADA TOYS</span>
+          </a>
+          <a href="../shop-all/ToyVaultShopAll.html?brand=bburago" class="rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-md flex items-center justify-center hover:border-light-primary transition-colors">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tracking-wide">Bburago</span>
+          </a>
+          <a href="../shop-all/ToyVaultShopAll.html?brand=pop-race" class="rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-md flex items-center justify-center hover:border-light-primary transition-colors">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tracking-wide">POP RACE</span>
+          </a>
+          <a href="../shop-all/ToyVaultShopAll.html?brand=trends" class="rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-md flex items-center justify-center hover:border-light-primary transition-colors">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tracking-wide">Trends Hobby</span>
+          </a>
+          <a href="../shop-all/ToyVaultShopAll.html?brand=cca" class="rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-md flex items-center justify-center hover:border-light-primary transition-colors">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tracking-wide">CCA</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section id="featured-collection" class="bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+        <div class="rounded-lg border border-light-outline-variant bg-light-surface overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-7">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCd2F1EZy1uhao80RkZw-BLbk85B3zsgQG11ybGj4HXO_MhdQX0_Jwj_8dSHjLTjnODTl9yJW96lrH6JGwcQ18xgC-s0vCAqoNLkab_posTcw-2Fv3ueLNjeXFsfKesAStzmh4NLpy8-pJw9dlIEa01ia-D1cnyIr-TYZ2E3A43IWkfK2m7lY8ij_YJw7JuIQI2hO8zNQ0WciR1W2S-M-jzJaEMF5KA9asqjCXewrYwXcZ54HpbKz4HZx1sn2rGAg" alt="Exclusive crimson 1:18 collector die-cast model in acrylic display case" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="96611d1bbe0a7d1f===../../images/featured_vault_edition.jpg">
+          </div>
+          <div class="lg:col-span-5 p-gutter-xl flex flex-col gap-gutter-md items-start">
+            <span data-design-text-token="label-md" class="inline-flex items-center px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+              Featured Collection
+            </span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+              The Vault Heritage Editions
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Numbered collector runs, museum-grade acrylic display cases, and certificate-backed die-cast masterpieces curated for serious enthusiasts.
+            </p>
+            <a href="../shop-all/ToyVaultShopAll.html?cat=collectibles" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Collection</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Shop With Us? -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+      <div class="text-center mb-gutter-xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Why Shop With Us?</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">verified</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Quality Products</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">100% authentic, factory-sealed models inspected for collector-grade finish.</p>
+        </div>
+
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Direct WhatsApp Ordering</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Instant stock confirmation, real-time photos, and personal order assistance via WhatsApp.</p>
+        </div>
+
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_shipping</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Reliable Delivery</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Double-boxed protective packaging with live pan-India tracked dispatch.</p>
+        </div>
+
+        <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">support_agent</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Customer Support</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Dedicated hobby specialists ready 7 days a week for sizing and parts advice.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-surface-container border-t border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section-sm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">TOY VAULT</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            A curated online destination for fine die-cast automobiles, precision RC models, and timeless collectibles.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <a href="https://wa.me/919791691028" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Us at +91 97916 91028" class="inline-flex items-center gap-2 px-3.5 py-2 rounded bg-light-primary text-light-on-primary hover:bg-brand-red transition-colors font-label text-label-md">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+              <span data-design-text-token="label-md">WhatsApp Us</span>
+            </a>
+            <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" aria-label="Follow Us on Instagram @toy_vault_vault" class="inline-flex items-center gap-2 px-3.5 py-2 rounded bg-light-inverse-surface text-light-inverse-on-surface hover:opacity-90 transition-opacity font-label text-label-md">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span data-design-text-token="label-md">Follow @toy_vault_vault</span>
+            </a>
+          </div>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">+91 97916 91028</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mb-1">Company</h3>
+          <a href="#about" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">About Toy Vault</a>
+          <a href="#contact" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Contact Us</a>
+          <a href="#faq" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Frequently Asked Questions</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mb-1">Customer Care</h3>
+          <a href="#shipping" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Shipping Policy</a>
+          <a href="#returns" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Return and Refund Policy</a>
+          <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20to%20track%20my%20order." target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Track Your Order</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mb-1">Legal</h3>
+          <a href="#privacy" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Privacy Policy</a>
+          <a href="#terms" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Terms and Conditions</a>
+        </div>
+      </div>
+
+      <div class="border-t border-light-outline-variant mt-gutter-xl pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">© 2026 TOY VAULT India Pvt. Ltd. All rights reserved.</p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Direct Collector Concierge • Pan-India Dispatch</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Contact Section (Desktop & Mobile) -->
+  <div aria-label="Direct Contact" class="fixed bottom-5 right-5 z-30 flex flex-col items-end gap-2">
+    <a href="https://www.instagram.com/toy_vault_vault/" target="_blank" rel="noopener noreferrer" aria-label="Follow Us on Instagram @toy_vault_vault" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant shadow-md hover:border-light-primary transition-colors font-label text-label-md">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      <span data-design-text-token="label-md">@toy_vault_vault</span>
+    </a>
+    <a href="https://wa.me/919791691028" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Us at +91 97916 91028" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary shadow-lg hover:bg-brand-red transition-colors font-label text-label-lg">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4.01.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.19-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path></svg>
+      <span data-design-text-token="label-lg">WhatsApp Us</span>
+    </a>
+  </div>
+
+  <!-- Account & Order Tracking Modal -->
+  <div id="account-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-inverse-surface/40">
+    <div class="w-full max-w-md rounded-lg bg-light-surface border border-light-outline-variant p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">My Account &amp; Orders</h2>
+        <button type="button" id="close-account" aria-label="Close account dialog" class="w-8 h-8 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        Signed in as <strong class="text-light-on-surface">Aarav Sharma</strong> (Collector Tier).
+      </p>
+      <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-1">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">Order #TV-2026-8419</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-success">In Transit</span>
+        </div>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Estimated delivery: Tomorrow by 6:00 PM</span>
+      </div>
+      <a href="https://wa.me/919791691028?text=Hi%20TOY%20VAULT%2C%20I%20would%20like%20an%20update%20on%20my%20order." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary text-center hover:bg-brand-red transition-colors">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Track Order on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="2b70b9eb23661720===../../images/prod_porsche_gt3.jpg|||e4044f6b9d5fab57===../../images/cat_rc_cars.jpg|||90c2579a63f2ce9e===../../images/prod_pop_race_skyline.jpg|||1b263e0eb7ae520a===../../images/prod_jada_charger.jpg|||562d92e6cfc9446a===../../images/cat_rc_jets.jpg|||fe181cb99e3c3293===../../images/cat_hot_wheels.jpg">
+    const formatINR = (v) => '₹' + Math.round(v).toLocaleString('en-IN');
+
+    const catalog = [
+      { name: 'Porsche 911 GT3 RS Weissach', price: 5499, cat: 'Bburago • 1:18', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCFTll3QNmy5RaBYR5ZDo7AVrdHOBYx2N50gDx5LlK5XipmUREzYoBB_PUyFxc6Xuknh6plCbVcHieX8NQjTabS3W-EmycG9kvXfZQ_gIGI9A031coHdnYZr0MDXmAt5b2sDZioQX7JNUOqiZCUUnhKlPu2nsoh-H-fLj2zHJbgB8PTnupFUKvakv6TGDSAhRljgkDAuWmxV9rq_pNXdDrCE5nocbZHP1WHsZmInmKSk-4km9ZaEdZFs9I' },
+      { name: 'Apex Brushless RC Drift Pro', price: 12499, cat: 'Trends Hobby • RC Cars', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBevw8YP41KICmWRLD2emV45uVPrUhKYuZkq5kX8L_fGZoJOq0CbvRc3a543NLYZkaodK68-x0XJqkBfVV7XyR27eS_W7C8CjwAVAXi8oDRBef7QkoUfHgALnJef3dAvN7THSJUi15xKdtLTe06ek0wEwnDxZUbn2I6_bZbt131ht9WP1wHHYFg8iN6lwmZ0kiN6wpSw_xaSUrHSwu8NqwUebWWonoHLM3shCEX6TVDZZxhoQ' },
+      { name: 'Nissan Skyline GT-R R34 V-Spec', price: 1999, cat: 'POP RACE • 1:64', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDOz3ZsYlmj0Teka9fpYIpJm7ECwRV-HOI0mxavYmJAMRPkx1WN4BRg_WQWC53_aUw_bo6f-vpRxCD2EOGF-j7Ikt-s9QnY05NN67na82fshCrqjTtr08dzXHXju-WPan2GmbKobRZhjkFDzdQx_PfukOqXJYmMCEBpk5_A3ZUHLJ13GphHx6vyAAF8WgTZGhl1HI1FL1pgNJQ2KNrRFMjtSlsSSxmtosn2IpOBQyh2ZWdG76kgc0gDMYIfeVb6eA' },
+      { name: '1970 Dodge Charger R/T', price: 2899, cat: 'JADA Toys • 1:24', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC8yDjUHx_6uFwrC5JlqWJa4tRF1r0sGepsqdVJhu9rnPsZWEhaQhFxnI1g1AD1ONy9YqzCimcBRoWB6Tj5lbr9o0T90OiYsnGrmM83-OX_OlIrrLF1AtbcUPKX_q7ZvqE67wb6lq2gHwit3w6k1Xro2lQQCsKr6qFYRMkA9_nJkAo6l2DSvE9-R8Rzj52IKHcjYwprF-jy3xt4Fol1JBFmrpPs9PXka1jq19tckZKEQqQiQhVEr_KMYhVe' },
+      { name: 'Falcon Twin-EDF 64mm Jet', price: 18499, cat: 'Trends Hobby • RC Jets', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBkPPAApNgrjBiyFR57KelFTXdgrvE8WOg8jHLwAcvZUVMll6DNHO5NMiv6jYXGS5OdZIX1eNTM093m7e3_u0lVir70tUqAnyHuOhlBQoPPwuKT0eQU1WkUPYfF8IqV1RSpUptc9j4RO0Uvdjcn7wAompQyuAkzrW8bvsR85wqZz2WXtOA0WAkNo2K5BcMwXdiM-7TInHBuACoT_ProDTsTfUOP2r2OJT1ynm9VKRTqBj1NR5Q' },
+      { name: 'RLC Spectraflame Red GT', price: 3299, cat: 'Hot Wheels • 1:64', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD8Rbe1KS3L2s0DR8VvP0H0f0GvSVfhiZnWlcBnXVIkIcqc_J0Ev-Hr10OwFknV3tiCmf-aiVez5ql19w-1edLGUTYRHLb8b_fZKr23pCz__yWlsaq4RZZofJP5EFDZw58ngPfdBUx1CvsGDgYpkgTBihpPNc4RlV3GCpCESOSzYwBxaDXsjk7bZDrECLqJEvej_VyS4ym8E8hrvlLff6KPihYgPGlUgBTJS9tuzMTy77q2rkfKVEU' }
+    ];
+
+    let wishlist = new Set();
+
+    function toggleWishlist(btn, name) {
+      if (wishlist.has(name)) {
+        wishlist.delete(name);
+        btn.classList.remove('text-light-primary');
+      } else {
+        wishlist.add(name);
+        btn.classList.add('text-light-primary');
+      }
+      const badge = document.getElementById('wishlist-badge');
+      badge.textContent = wishlist.size;
+      badge.hidden = wishlist.size === 0;
+    }
+
+    const searchInput = document.getElementById('header-search');
+    const searchBox = document.getElementById('search-suggestions');
+    const searchList = document.getElementById('search-results-list');
+
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q) { searchBox.hidden = true; return; }
+      const matches = catalog.filter(p => p.name.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q)).slice(0, 4);
+      searchList.innerHTML = matches.length
+        ? matches.map(m => `
+            <li>
+              <a href="../product-detail/ToyVaultProductDetail.html" class="flex items-center gap-3 px-gutter-md py-2.5 hover:bg-light-surface-container-low">
+                <img src="${m.img}" alt="${m.name}" class="w-10 h-10 rounded object-cover">
+                <div class="min-w-0 flex-1">
+                  <p class="font-title text-title-md text-light-on-surface truncate">${m.name}</p>
+                  <p class="font-label text-label-md text-light-on-surface-variant">${m.cat} &bull; ${formatINR(m.price)}</p>
+                </div>
+              </a>
+            </li>`).join('')
+        : '<li class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant">No matching products found.</li>';
+      searchBox.hidden = false;
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!searchInput.contains(e.target) && !searchBox.contains(e.target)) searchBox.hidden = true;
+    });
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      const nav = document.getElementById('mobile-nav');
+      nav.hidden = !nav.hidden;
+    });
+
+    document.getElementById('account-btn').addEventListener('click', () => { document.getElementById('account-modal').hidden = false; });
+    document.getElementById('close-account').addEventListener('click', () => { document.getElementById('account-modal').hidden = true; });
+  </script>
+
+
+</body></html>
